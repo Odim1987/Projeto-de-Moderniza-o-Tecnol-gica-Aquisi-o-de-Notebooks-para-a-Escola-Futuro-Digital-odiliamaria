@@ -1,0 +1,19 @@
+# Projeto Técnico - Aquisição de Notebooks para a Escola Futuro Digital
+
+Este repositório contém a documentação completa do projeto de modernização tecnológica para a substituição dos computadores atuais por **notebooks**, garantindo maior mobilidade, eficiência e inovação no processo de ensino-aprendizagem.
+
+## Estrutura do Repositório
+
+- 📄 **docs/PROJETO_TECNICO.md** → Documento técnico detalhado.  
+- 📂 **docs/IMAGENS/** → Imagens de apoio utilizadas no projeto.  
+- 📊 **orçamento/orcamento.xlsx** → Planilha com o orçamento detalhado.  
+- ⚖️ **LICENSE** → Licença de uso do projeto.  
+
+## Objetivo
+Garantir infraestrutura tecnológica moderna para apoiar práticas pedagógicas inovadoras, promovendo **flexibilidade, segurança e eficiência** no uso de recursos digitais.
+
+## Como Navegar
+- Leia o [Documento Técnico](./docs/PROJETO_TECNICO.md).  
+- Consulte o [Orçamento Detalhado](./orçamento/orcamento.xlsx).  
+
+---
